@@ -1,0 +1,62 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.Header_Container {
+  width: 100%;
+  height: 100px;
+  background-color: purple;
+  display: flex;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  gap: 50px;
+  padding: 30px;
+  font-size: 25px;
+}
+
+li {
+  list-style: none;
+}
+
+.logo {
+  font-size: 30px;
+  color: white;
+}
+
+.iconsright {
+  display: flex;
+  gap: 50px;
+  padding: 30px;
+}
+
+.forhamburger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  ul {
+    display: none;
+  }
+
+  .iconsright {
+    display: flex;
+    gap: 5px;
+  }
+  .forhamburger {
+    display: flex;
+    font-size: 35px;
+    margin-top: 10px;
+    gap: 10px;
+    margin: auto;
+    width: 200px;
+    height: 80px;
+    margin-left: 5px;
+    align-items: center;
+    background-color: black;
+    color: white;
+  }
+}
